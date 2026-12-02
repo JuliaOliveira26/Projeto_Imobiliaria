@@ -1,0 +1,98 @@
+
+/* IMPORTA TODO O CSS DA PÁGINA DE LOGIN */
+@import url("../login/style.css");
+
+
+/* TERMOS DE USO E POLÍTICA DE PRIVACIDADE */
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 10px 5px 25px;
+    cursor: pointer;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.termos input {
+    display: none;
+}
+
+.check {
+    width: 23px;
+    height: 23px;
+    border: 2px solid #aaa;
+    border-radius: 4px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.termos input:checked + .check {
+    background-color: #2875e8;
+    border-color: #2875e8;
+}
+
+.termos input:checked + .check::after {
+    content: "✓";
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.texto-termos a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 700px) {
+
+    .termos {
+        font-size: 21px;
+        gap: 12px;
+        margin: 10px 5px 28px;
+    }
+
+    .check {
+        width: 36px;
+        height: 36px;
+        border-radius: 6px;
+        border-width: 3px;
+    }
+
+    .termos input:checked + .check::after {
+        font-size: 27px;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 450px) {
+
+    .termos {
+        font-size: 14px;
+        gap: 9px;
+        margin-bottom: 22px;
+    }
+
+    .check {
+        width: 25px;
+        height: 25px;
+        border-width: 2px;
+    }
+
+    .termos input:checked + .check::after {
+        font-size: 19px;
+    }
+
+}
