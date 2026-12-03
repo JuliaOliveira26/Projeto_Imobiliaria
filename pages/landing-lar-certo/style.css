@@ -159,12 +159,26 @@ body {
   .busca__botao {
     grid-column: 1 / -1;
   }
+  /* Categorias viram uma faixa que desliza para o lado (sem sobrar card sozinho) */
   .categorias {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .categorias > * {
+    flex: 0 0 200px;
+    scroll-snap-align: start;
   }
   #destaques {
     grid-template-columns: repeat(2, 1fr);
     gap: 32px;
+  }
+  .busca__botao {
+    min-width: 0;
+    width: 100%;
   }
 }
 
@@ -180,7 +194,9 @@ body {
     grid-template-columns: 1fr;
     padding: 24px 16px;
   }
-  .categorias,
+  .categorias > * {
+    flex-basis: 160px;
+  }
   #destaques {
     grid-template-columns: 1fr;
   }

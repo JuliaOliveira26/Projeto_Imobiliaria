@@ -38,8 +38,10 @@ formularioLogin.addEventListener("submit", function(evento) {
 
     const email = document.getElementById("email").value.trim();
 
+    const nomeDoEmail = email.split("@")[0];
+
     LarCerto.auth.entrar({
-        nome: email.split("@")[0],
+        nome: nomeDoEmail.charAt(0).toUpperCase() + nomeDoEmail.slice(1),
         email: email
     });
 

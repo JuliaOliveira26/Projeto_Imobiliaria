@@ -495,7 +495,7 @@
 
 .lc-grid-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 32px;
 }
 
@@ -676,3 +676,11 @@ body.lc-modal-open { overflow: hidden; }
 }
 .lc-cta:hover { background: var(--lc-gold-hover); }
 .lc-cta img { width: 22px; height: 22px; }
+
+/* ---------- Header em telas pequenas: só ícones ---------- */
+@media (max-width: 480px) {
+  .lc-account__label,
+  .lc-cta span { display: none; }
+  .lc-cta { padding: 10px; }
+  .lc-logo__img { height: 32px; }
+}

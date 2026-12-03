@@ -29,6 +29,13 @@ body {
   object-fit: cover;
 }
 
+.usuario__avatar--inicial {
+  display: grid;
+  place-items: center;
+  background: var(--lc-gold);
+  font: 600 56px var(--lc-font-sans);
+}
+
 .usuario__nome {
   margin: 14px 0 0;
   font-size: 24px;
