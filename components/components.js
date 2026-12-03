@@ -56,7 +56,9 @@
     });
   }
 
-  var SIMULAR_LOGIN = true;
+  // Páginas com <body data-requer-login> mandam o visitante para a tela de login.
+  // SIMULAR_LOGIN = true pula o login (entra como usuário de exemplo): use só para testes.
+  var SIMULAR_LOGIN = false;
   var USUARIO_FAKE = {
     nome: "Maria Luisa Alves de Oliveira",
     email: "maria.luisa@email.com",

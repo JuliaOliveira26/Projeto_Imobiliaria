@@ -215,12 +215,14 @@ LarCerto.fecharModal(); // também fecha com ESC ou clicando fora
 
 Outras classes úteis: `lc-btn--block` (largura total), `lc-btn--pill` (arredondado), `lc-container` (centraliza o conteúdo) e `lc-grid-cards` (grade responsiva de cards).
 
-### 7. Login (simulado) e páginas protegidas
+### 7. Login e páginas protegidas
 
-- A landing e as páginas de login/cadastro são públicas. As demais exigem usuário logado: coloque `data-requer-login` no `<body>`.
+- A landing, o login e o cadastro são públicos. As demais páginas exigem usuário logado: coloque `data-requer-login` no `<body>`.
   ```html
   <body data-requer-login>
   ```
-- No header, o visitante vê **Entrar**. Logado, vê o nome (ex.: "Maria") com um menu (Meu perfil, Favoritos, Sair).
-- Enquanto não existe a tela de login, `SIMULAR_LOGIN = true` em `components/components.js` entra sozinho com o usuário "Maria Silva" ao abrir uma página protegida. Quando o login estiver pronto, troque para `false` e as páginas protegidas passam a redirecionar para `pages/login/index.html`.
-- Para logar por código: `LarCerto.auth.entrar({ nome: "Ana Souza", email: "ana@email.com" })`. Para sair: `LarCerto.auth.sair()`.
+- Quem não está logado é enviado para `pages/login/index.html` e, depois de entrar, volta para a página que tentou abrir.
+- Favoritar um card funciona mesmo sem login (o contador do coração conta), mas para **ver** a página de Favoritos é preciso entrar.
+- No header, o visitante vê **Entrar**. Logado, vê o nome com um menu (Meu perfil, Favoritos, Sair).
+- O login ainda é simulado: qualquer e-mail entra e o usuário fica salvo no navegador (`localStorage`). Para testar sem passar pela tela de login, coloque `SIMULAR_LOGIN = true` em `components/components.js`.
+- Por código: `LarCerto.auth.entrar({ nome: "Ana", email: "ana@email.com" })` e `LarCerto.auth.sair()`.

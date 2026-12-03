@@ -10,9 +10,8 @@ body {
   display: flex;
   align-items: flex-start;
   box-sizing: border-box;
-  min-height: 720px;
-  aspect-ratio: 1440 / 1060;
-  padding: clamp(150px, 20vw, 240px) 60px 40px;
+  min-height: clamp(480px, 50vw, 720px);
+  padding: clamp(130px, 14vw, 200px) 60px 40px;
   background: #eceff3 url("../../assets/images/sobre-hero.jpg") 75% center / cover no-repeat;
 }
 
@@ -191,6 +190,11 @@ body {
 }
 
 @media (max-width: 640px) {
+  .banner {
+    min-height: 200px;
+    object-fit: cover;
+    object-position: left center;
+  }
   .hero {
     min-height: 520px;
     padding: 120px 24px 24px;
