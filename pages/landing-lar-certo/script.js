@@ -25,3 +25,14 @@ document.addEventListener("DOMContentLoaded", function () {
     window.location.href = "../filtros/index.html?" + params.toString();
   });
 });
+
+(function () {
+  var video = document.querySelector(".hero__video");
+  if (!video) return;
+
+  var celular = window.matchMedia("(max-width: 640px)").matches;
+  var reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var economiaDeDados = navigator.connection && navigator.connection.saveData;
+
+  if (celular || reduzirMovimento || economiaDeDados) video.remove();
+})();
