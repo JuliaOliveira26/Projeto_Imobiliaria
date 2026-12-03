@@ -1,0 +1,252 @@
+/* ===== Página: Detalhes do imóvel ===== */
+.detalhes {
+  --d-bg-card: #f9f9f7;
+  --d-texto: #111;
+  --d-muted: #6f6f6f;
+  --d-raio: 16px;
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--d-texto);
+  padding-top: 44px;
+  padding-bottom: 64px;
+}
+
+.detalhes svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.detalhes svg.icone-cheio { fill: currentColor; stroke: none; }
+
+/* ---------- Layout do topo ---------- */
+.topo {
+  display: grid;
+  grid-template-columns: minmax(0, 824fr) minmax(0, 385fr);
+  gap: 52px;
+  align-items: start;
+}
+.topo__esq, .topo__dir { min-width: 0; }
+
+/* ---------- Galeria ---------- */
+.galeria {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+  gap: 14px;
+  aspect-ratio: 824 / 354;
+}
+.galeria__principal {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+  min-height: 0;
+}
+.galeria__lateral {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 4px;
+  min-height: 0;
+}
+.galeria__thumb {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 20px;
+  overflow: hidden;
+  min-height: 0;
+}
+.galeria__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s;
+}
+.galeria__thumb:hover img { transform: scale(1.04); }
+.galeria__mais {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, .25);
+  color: #fff;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* ---------- Título ---------- */
+.titulo-linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 18px;
+  margin-top: 22px;
+}
+.titulo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.acoes { display: flex; gap: 20px; padding-right: 22px; }
+.icone-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--d-texto);
+  display: grid;
+  place-items: center;
+}
+.icone-btn svg { width: 24px; height: 24px; }
+.icone-btn:hover { opacity: .7; }
+.btn-favorito.ativo svg { fill: #d9363e; stroke: #d9363e; }
+
+.local {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 18px;
+  margin: 10px 0 22px;
+  font-size: 12px;
+  color: var(--d-muted);
+}
+.local svg { width: 20px; height: 20px; color: #333; }
+.local i { font-style: normal; margin: 0 4px; }
+
+/* ---------- Preço ---------- */
+.preco-card {
+  background: var(--d-bg-card);
+  border-radius: var(--d-raio);
+  padding: 38px 18px 20px;
+  margin-bottom: 11px;
+}
+.preco { font-size: 30px; font-weight: 600; letter-spacing: -.5px; margin-bottom: 20px; }
+.taxas {
+  background: #e8e8e8;
+  border-radius: 10px;
+  padding: 0 30px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  max-width: 747px;
+}
+.taxas span { color: var(--d-muted); font-weight: 400; }
+
+/* ---------- Características ---------- */
+.specs {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 14px;
+}
+.spec {
+  background: var(--d-bg-card);
+  border-radius: 14px;
+  height: 102px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.spec svg { width: 22px; height: 22px; }
+.spec strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.spec small { display: block; font-size: 12px; font-weight: 500; line-height: 1.3; }
+
+/* ---------- Descrição ---------- */
+.descricao {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 32px 42px;
+}
+.descricao h2 {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+.descricao p {
+  font-size: 14px;
+  line-height: 1.3;
+  color: #4a4a4a;
+  margin-bottom: 24px;
+}
+.descricao p:last-of-type { margin-bottom: 0; }
+.descricao__botoes { display: grid; gap: 18px; margin-top: 40px; }
+
+.btn-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 45px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+.btn-icone svg { width: 26px; height: 26px; color: #fff; }
+.btn-icone span { text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---------- Mapa ---------- */
+.mapa {
+  margin-top: 16px;
+  height: 243px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #dfe8dc;
+}
+.mapa iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* ---------- Divisor ---------- */
+.divisor {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 18px 0 40px;
+  color: var(--d-muted);
+  font-size: 20px;
+  font-weight: 400;
+}
+.divisor::before, .divisor::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #8d8d86;
+}
+.divisor::before { flex: 0 0 41.5%; }
+
+/* ---------- Alugar ---------- */
+.aluguel { margin-top: 48px; }
+.aluguel h2 { font-size: 28px; font-weight: 300; line-height: 1.2; margin-bottom: 14px; }
+.aluguel p { font-size: 20px; font-weight: 300; line-height: 1.2; color: #444; margin-bottom: 22px; }
+.aluguel__btn { min-width: 243px; height: 45px; border-radius: 6px; font-size: 20px; font-weight: 400; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1000px) {
+  .topo { grid-template-columns: 1fr; gap: 24px; }
+  .divisor::before { flex: 1; }
+}
+@media (max-width: 600px) {
+  .detalhes { padding-top: 24px; }
+  .galeria { grid-template-columns: 1fr; aspect-ratio: auto; }
+  .galeria__principal { aspect-ratio: 4 / 3; }
+  .galeria__lateral { grid-template-rows: none; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .galeria__thumb { aspect-ratio: 4 / 3; }
+  .titulo { font-size: 17px; }
+  .acoes { padding-right: 0; }
+  .specs { grid-template-columns: 1fr; }
+  .preco { font-size: 24px; }
+  .taxas { height: auto; padding: 12px 16px; flex-wrap: wrap; }
+  .divisor { font-size: 16px; gap: 12px; }
+  .aluguel h2 { font-size: 22px; }
+  .aluguel p { font-size: 16px; }
+}
