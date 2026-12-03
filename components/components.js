@@ -57,7 +57,12 @@
   }
 
   var SIMULAR_LOGIN = true;
-  var USUARIO_FAKE = { nome: "Maria Silva", email: "maria.silva@email.com" };
+  var USUARIO_FAKE = {
+    nome: "Maria Luisa Alves de Oliveira",
+    email: "maria.luisa@email.com",
+    avatar: "assets/images/avatar-maria.png",
+  };
+  var CONTATO_URL = "https://wa.me/5547999999999";
 
   function usuarioLogado() {
     try {
@@ -91,16 +96,21 @@
     ["sobre", "Sobre Nós", "pages/fale-conosco/index.html"],
   ];
 
-  function htmlConta() {
+  function htmlConta(opcoes) {
+    if (opcoes && opcoes.cta) {
+      return '<a class="lc-cta" href="' + CONTATO_URL + '" target="_blank" rel="noopener">' + icone("bi--telephone-minus") + "<span>" + esc(opcoes.cta) + "</span></a>";
+    }
     var usuario = usuarioLogado();
     if (!usuario) return '<a class="lc-account" href="' + url("pages/login/index.html") + '">Entrar</a>';
 
     var primeiroNome = esc(String(usuario.nome || "Minha conta").split(" ")[0]);
     var inicial = esc(String(usuario.nome || "?").charAt(0).toUpperCase());
+    var avatar = usuario.avatar ? url(usuario.avatar) : "";
     return (
       '<div class="lc-conta">' +
       '<button class="lc-account" type="button" aria-expanded="false" aria-haspopup="true">' +
-      '<span class="lc-account__avatar lc-account__avatar--inicial">' + inicial + "</span>" +
+      '<span class="lc-account__avatar lc-account__avatar--inicial">' +
+      (avatar ? '<img src="' + esc(avatar) + '" alt="">' : inicial) + "</span>" +
       '<span class="lc-account__label">' + primeiroNome + "</span></button>" +
       '<div class="lc-conta__menu" hidden>' +
       '<p class="lc-conta__email">' + esc(usuario.email || "") + "</p>" +
@@ -154,7 +164,7 @@
       '<a class="lc-icon-btn" href="' + url("pages/favoritos/index.html") + '" aria-label="Favoritos">' +
       icone("basil--heart-outline") +
       '<span class="lc-count" data-favoritos-count hidden>0</span></a>' +
-      htmlConta() +
+      htmlConta(opcoes) +
       "</div>" +
       '<button class="lc-burger" type="button" aria-expanded="false" aria-controls="lc-nav" aria-label="Abrir menu">' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>' +
@@ -323,6 +333,8 @@
     renderCards: renderCards,
     criarCard: criarCard,
     criarCategoria: criarCategoria,
+    raiz: RAIZ,
+    url: url,
     mostrarToast: mostrarToast,
     marcarMenu: marcarMenu,
     auth: { usuario: usuarioLogado, entrar: entrar, sair: sair },
