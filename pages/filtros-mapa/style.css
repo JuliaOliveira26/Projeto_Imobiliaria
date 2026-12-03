@@ -27,6 +27,17 @@
   border: 0;
 }
 
+@media (max-width: 1200px) {
+  .listagem--mapa,
+  .listagem--mapa.sem-painel {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 38%);
+  }
+  .listagem--mapa .listagem__painel {
+    grid-column: 1 / -1;
+    position: static;
+  }
+}
+
 @media (max-width: 900px) {
   .listagem--mapa,
   .listagem--mapa.sem-painel {
