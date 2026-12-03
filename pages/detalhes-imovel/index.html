@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do imóvel | LarCerto</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Componentes globais -->
+  <link rel="stylesheet" href="../../components/components.css">
+  <script src="../../components/components.js" defer></script>
+
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div data-component="header" data-active="comprar"></div>
+
+  <main class="lc-container detalhes">
+
+    <!-- ========== TOPO ========== -->
+    <section class="topo">
+
+      <!-- Coluna esquerda -->
+      <div class="topo__esq">
+
+        <!-- Galeria -->
+        <div class="galeria">
+          <img class="galeria__principal" id="foto-principal" src="../../assets/images/imoveis/alugar-5.jpg" alt="Sala de jantar integrada com churrasqueira">
+          <div class="galeria__lateral">
+            <button class="galeria__thumb" id="thumb-1" type="button" aria-label="Ver foto 2">
+              <img src="../../assets/images/imoveis/imagem 11.jpg" alt="Sala de estar">
+            </button>
+            <button class="galeria__thumb" id="thumb-2" type="button" aria-label="Ver foto 3">
+              <img src="../../assets/images/imoveis/imagem 12.avif" alt="Cozinha">
+              <span class="galeria__mais" id="fotos-restantes">+4</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Título + ações -->
+        <div class="titulo-linha">
+          <h1 class="titulo">Apartamento - Residencial Maiorca</h1>
+          <div class="acoes">
+            <button class="icone-btn" id="btn-compartilhar" type="button" aria-label="Compartilhar">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+            </button>
+            <button class="icone-btn btn-favorito" id="btn-favorito" type="button" aria-label="Favoritar" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="local">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Anita Garibaldi <i>|</i> Joinville - SC</span>
+        </p>
+
+        <!-- Preço -->
+        <div class="preco-card">
+          <p class="preco">R$ 1.200.000</p>
+          <p class="taxas"><span>Condomínio:</span> R$1.850/mês - IPTU: R$ 620/mês</p>
+        </div>
+
+        <!-- Características -->
+        <ul class="specs">
+          <li class="spec">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+            <div><strong>2 Vagas</strong><small>Demarcadas</small></div>
+          </li>
+          <li class="spec">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></svg>
+            <div><strong>3 Quartos</strong><small>2 Suítes</small></div>
+          </li>
+          <li class="spec">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.7 3 4 3.7 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/><path d="m10 5-2 2"/><path d="M2 12h20"/><path d="M7 19v2"/><path d="M17 19v2"/></svg>
+            <div><strong>2 Banh.</strong><small>Lavabo social</small></div>
+          </li>
+          <li class="spec">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 9 6 6"/><path d="M9 13V9h4"/><path d="M15 11v4h-4"/></svg>
+            <div><strong>Área total:</strong><small>77 m²</small></div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Coluna direita -->
+      <aside class="topo__dir">
+        <div class="descricao">
+          <h2>Apartamento com 2 quartos sendo 1 suíte,
+            sacada com churrasqueira no Anita Garibaldi.</h2>
+          <p>Apartamento localizado no bairro Anita Garibaldi, situado no 4º andar, com ambientes arejados e iluminados pelo sol da manhã, composto por sala de estar, cozinha, 2 dormitórios sendo 1 suíte, banheiro social, área de serviço e sacada com churrasqueira. O edifício oferece interfone, elevador, portão automático, 1 vaga de garagem coberta e salão de festa.</p>
+          <p>Boa localização, próximo de escolas, supermercados, restaurantes, lanchonetes e comércios o geral do bairro.</p>
+
+          <div class="descricao__botoes">
+            <button class="lc-btn lc-btn--whatsapp lc-btn--block btn-icone" id="btn-whatsapp" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+              <span>Fale pelo WhatsApp</span>
+            </button>
+            <button class="lc-btn lc-btn--primary lc-btn--block btn-icone" id="btn-agendar" type="button">
+              <svg class="icone-cheio" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 1.5 12H5v9h5.5v-6h3v6H19v-9h3.5z"/></svg>
+              <span>Agendar visita</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mapa">
+          <iframe
+            title="Localização do imóvel"
+            src="https://www.google.com/maps?q=Anita+Garibaldi,+Joinville+-+SC&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- ========== IMÓVEIS SIMILARES ========== -->
+    <div class="divisor"><span>Imóveis Similares</span></div>
+     
+
+    <div id="lista-imoveis" class="lc-grid-cards"></div>
+
+    <!-- ========== O QUE PRECISO PARA ALUGAR ========== -->
+    <section class="aluguel">
+      <h2>O que preciso para alugar esse imóvel?</h2>
+      <p>Envie os documentos de forma digital.<br>Cada modalidade de fiança exige uma lista de documentos específica.</p>
+      <button class="lc-btn lc-btn--primary aluguel__btn" id="btn-saber-mais" type="button">Quero Saber mais</button>
+    </section>
+
+  </main>
+
+  <div data-component="footer"></div>
+
+</body>
+</html>
