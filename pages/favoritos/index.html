@@ -6,44 +6,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Favoritos | Lar Certo Imóveis</title>
+    <link rel="stylesheet" href="../../components/components.css">
     <link rel="stylesheet" href="style.css">
+    <script src="../../components/components.js" defer></script>
 </head>
 
-<body>
+<body data-requer-login>
 
-    <!-- CABEÇALHO DESKTOP -->
-    <header class="cabecalho desktop">
-
-        <a href="../index.html" class="logo">
-            <img src="../../assets/images/logo.png" alt="Lar Certo Imóveis">
-        </a>
-
-        <nav class="navegacao">
-            <a href="../comprar/index.html">Comprar</a>
-            <a href="../alugar/index.html">Alugar</a>
-            <a href="../imoveis/index.html">Imóveis</a>
-            <a href="../sobre-nos/index.html" >Sobre Nós</a>
-        </nav>
-
-        <a href="../entrar/index.html" class="minha-conta">
-            <img src="../../assets/images/profile.png" alt="Foto do perfil">
-            <span onclick="window.location.href='../perfil/index.html'"  id="abaCriar" type="button"
->Minha conta</span>
-        </a>
-
-    </header>
-
-
+    <!-- CABEÇALHO DESKTOP: componente global (a classe "desktop" esconde no celular, onde usamos o cabeçalho mobile abaixo) -->
+    <div class="desktop">
+        <div data-component="header"></div>
+    </div>
     <!-- CABEÇALHO MOBILE -->
     <header class="cabecalho-mobile">
 
-        <a href="../index.html" class="voltar">
+        <a href="../landing-lar-certo/index.html" class="voltar">
             <span></span>
         </a>
 
         <h1>Favoritos</h1>
 
-        <a href="../index.html" class="logo-mobile">
+        <a href="../landing-lar-certo/index.html" class="logo-mobile">
             <img src="../../assets/images/logopequena.png" alt="Lar Certo">
         </a>
 
@@ -211,7 +194,7 @@
                 <p>Continue buscando e salve seus favoritos para comparar depois.</p>
             </div>
 
-            <a href="../imoveis/index.html" class="botao-buscar">
+            <a href="../filtros/index.html" class="botao-buscar">
                 Buscar imóveis <span>›</span>
             </a>
 
@@ -220,25 +203,20 @@
     </main>
 
 
-    <!-- RODAPÉ DESKTOP -->
-    <footer class="rodape desktop">
-        <p>
-            2026 © Lar Certo Imóveis. Todos os direitos reservados.
-            <span>•</span>
-            <a href="../politica-privacidade/index.html">Política de Privacidade</a>
-        </p>
-    </footer>
-
+    <!-- RODAPÉ DESKTOP: componente global -->
+    <div class="desktop">
+        <div data-component="footer"></div>
+    </div>
 
     <!-- MENU INFERIOR MOBILE -->
     <nav class="menu-mobile">
 
-        <a href="../index.html" class="item-menu">
+        <a href="../landing-lar-certo/index.html" class="item-menu">
             <img src="../../assets/images/casinha.png" alt="">
             <span>Início</span>
         </a>
 
-        <a href="../imoveis/index.html" class="item-menu">
+        <a href="../filtros/index.html" class="item-menu">
             <img src="../../assets/images/lupa.png" alt="">
             <span>Buscar</span>
         </a>
@@ -248,11 +226,11 @@
             <span>Favoritos</span>
         </a>
 
-        <a href="../index.html" class="item-menu">
+        <a href="../landing-lar-certo/index.html" class="item-menu">
             <img src="../../assets/images/logopequena.png" alt="">
         </a>
 
-        <a href="../entrar/index.html" class="item-menu">
+        <a href="../perfil/index.html" class="item-menu">
             <img src="../../assets/images/perfilzinho.png" alt="">
             <span>Perfil</span>
         </a>

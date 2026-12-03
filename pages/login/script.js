@@ -30,3 +30,22 @@ botaoSenha.addEventListener("click", function() {
     }
 
 });
+const formularioLogin = document.getElementById("formulario");
+
+formularioLogin.addEventListener("submit", function(evento) {
+
+    evento.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+
+    LarCerto.auth.entrar({
+        nome: email.split("@")[0],
+        email: email
+    });
+
+    const voltar = new URLSearchParams(window.location.search).get("voltar");
+    const mesmoSite = voltar && new URL(voltar, window.location.href).origin === window.location.origin;
+
+    window.location.href = mesmoSite ? voltar : "../landing-lar-certo/index.html";
+
+});
