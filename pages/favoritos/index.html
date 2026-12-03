@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favoritos | Lar Certo Imóveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO DESKTOP -->
+    <header class="cabecalho desktop">
+
+        <a href="../index.html" class="logo">
+            <img src="../../assets/images/logo.png" alt="Lar Certo Imóveis">
+        </a>
+
+        <nav class="navegacao">
+            <a href="../comprar/index.html">Comprar</a>
+            <a href="../alugar/index.html">Alugar</a>
+            <a href="../imoveis/index.html">Imóveis</a>
+            <a href="../sobre-nos/index.html" >Sobre Nós</a>
+        </nav>
+
+        <a href="../entrar/index.html" class="minha-conta">
+            <img src="../../assets/images/profile.png" alt="Foto do perfil">
+            <span onclick="window.location.href='../perfil/index.html'"  id="abaCriar" type="button"
+>Minha conta</span>
+        </a>
+
+    </header>
+
+
+    <!-- CABEÇALHO MOBILE -->
+    <header class="cabecalho-mobile">
+
+        <a href="../index.html" class="voltar">
+            <span></span>
+        </a>
+
+        <h1>Favoritos</h1>
+
+        <a href="../index.html" class="logo-mobile">
+            <img src="../../assets/images/logopequena.png" alt="Lar Certo">
+        </a>
+
+    </header>
+
+
+    <main class="conteudo">
+
+        <section class="titulo-pagina desktop">
+            <h1>Favoritos</h1>
+            <p>Seus imóveis favoritos, sempre à mão.</p>
+        </section>
+
+
+        <!-- FILTROS -->
+        <section class="barra-filtros">
+
+            <div class="filtros">
+
+                <button class="filtro ativo" data-filtro="todos">
+                    Todos (4)
+                </button>
+
+                <button class="filtro" data-filtro="casa">
+                    Casas (2)
+                </button>
+
+                <button class="filtro" data-filtro="apartamento">
+                    Apartamentos (2)
+                </button>
+
+            </div>
+
+            <div class="ordenacao">
+                <label for="ordenar">Ordenar por</label>
+
+                <select id="ordenar">
+                    <option value="recentes">Mais Recentes</option>
+                    <option value="menor-preco">Menor Preço</option>
+                    <option value="maior-preco">Maior Preço</option>
+                </select>
+            </div>
+
+        </section>
+
+
+        <!-- LISTA DE IMÓVEIS -->
+        <section class="lista-imoveis" id="listaImoveis">
+
+            <!-- 1 - CASA EM CONDOMÍNIO -->
+            <article class="card-imovel" data-tipo="casa" data-preco="1200000" data-data="4">
+
+                <div class="imagem-imovel">
+                    <img src="../../assets/images/casa.fav1.png" alt="Casa em condomínio">
+
+                    <button class="botao-favorito" aria-label="Remover dos favoritos">
+                        <img src="../../assets/images/coracao.png" alt="">
+                    </button>
+                </div>
+
+                <div class="informacoes-imovel">
+                    <h2>Casa em condomínio</h2>
+                    <p class="localizacao">Centro | Joinville - SC</p>
+                    <p class="preco">R$ 1.200.000,00</p>
+
+                    <div class="detalhes">
+                        <span>184m²</span>
+                        <span>3 quartos</span>
+                        <span>3 banheiros</span>
+                        <span>4 vagas</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 2 - CASA EM CONDOMÍNIO -->
+            <article class="card-imovel" data-tipo="casa" data-preco="2190000" data-data="3">
+
+                <div class="imagem-imovel">
+                    <img src="../../assets/images/casa.fav2.png" alt="Casa em condomínio">
+
+                    <button class="botao-favorito" aria-label="Remover dos favoritos">
+                        <img src="../../assets/images/coracao.png" alt="">
+                    </button>
+                </div>
+
+                <div class="informacoes-imovel">
+                    <h2>Casa em condomínio</h2>
+                    <p class="localizacao">América | Joinville - SC</p>
+                    <p class="preco">R$ 2.190.000,00</p>
+
+                    <div class="detalhes">
+                        <span>340m²</span>
+                        <span>5 quartos</span>
+                        <span>4 banheiros</span>
+                        <span>5 vagas</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 3 - APARTAMENTO -->
+            <article class="card-imovel" data-tipo="apartamento" data-preco="3080000" data-data="2">
+
+                <div class="imagem-imovel">
+                    <img src="../../assets/images/casa.fav3.png" alt="Apartamento">
+
+                    <button class="botao-favorito" aria-label="Remover dos favoritos">
+                        <img src="../../assets/images/coracao.png" alt="">
+                    </button>
+                </div>
+
+                <div class="informacoes-imovel">
+                    <h2>Apartamento</h2>
+                    <p class="localizacao">Atiradores | Joinville - SC</p>
+                    <p class="preco">R$ 3.080.000,00</p>
+
+                    <div class="detalhes">
+                        <span>294m²</span>
+                        <span>4 quartos</span>
+                        <span>4 banheiros</span>
+                        <span>6 vagas</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- 4 - APARTAMENTO -->
+            <article class="card-imovel" data-tipo="apartamento" data-preco="570000" data-data="1">
+
+                <div class="imagem-imovel">
+                    <img src="../../assets/images/casa.fav4.png" alt="Apartamento">
+
+                    <button class="botao-favorito" aria-label="Remover dos favoritos">
+                        <img src="../../assets/images/coracao.png" alt="">
+                    </button>
+                </div>
+
+                <div class="informacoes-imovel">
+                    <h2>Apartamento</h2>
+                    <p class="localizacao">Atiradores | Joinville - SC</p>
+                    <p class="preco">R$ 570.000,00</p>
+
+                    <div class="detalhes">
+                        <span>89m²</span>
+                        <span>2 quartos</span>
+                        <span>2 banheiros</span>
+                        <span>2 vagas</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- MENSAGEM DE BUSCA -->
+        <section class="mensagem-busca">
+
+            <div>
+                <h2>Ainda não encontrou o imóvel ideal?</h2>
+                <p>Continue buscando e salve seus favoritos para comparar depois.</p>
+            </div>
+
+            <a href="../imoveis/index.html" class="botao-buscar">
+                Buscar imóveis <span>›</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ DESKTOP -->
+    <footer class="rodape desktop">
+        <p>
+            2026 © Lar Certo Imóveis. Todos os direitos reservados.
+            <span>•</span>
+            <a href="../politica-privacidade/index.html">Política de Privacidade</a>
+        </p>
+    </footer>
+
+
+    <!-- MENU INFERIOR MOBILE -->
+    <nav class="menu-mobile">
+
+        <a href="../index.html" class="item-menu">
+            <img src="../../assets/images/casinha.png" alt="">
+            <span>Início</span>
+        </a>
+
+        <a href="../imoveis/index.html" class="item-menu">
+            <img src="../../assets/images/lupa.png" alt="">
+            <span>Buscar</span>
+        </a>
+
+        <a href="index.html" class="item-menu selecionado">
+            <img src="../../assets/images/coracaodourado.png" alt="">
+            <span>Favoritos</span>
+        </a>
+
+        <a href="../index.html" class="item-menu">
+            <img src="../../assets/images/logopequena.png" alt="">
+        </a>
+
+        <a href="../entrar/index.html" class="item-menu">
+            <img src="../../assets/images/perfilzinho.png" alt="">
+            <span>Perfil</span>
+        </a>
+
+    </nav>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
