@@ -1,98 +1,569 @@
 
-/* IMPORTA TODO O CSS DA PÁGINA DE LOGIN */
-@import url("../login/style.css");
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    min-height: 100vh;
+    background-color: #f3f0ea;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #222;
+}
+
+/* ÁREA PRINCIPAL */
+.auth {
+    width: 90%;
+    max-width: 1330px;
+    min-height: 820px;
+    margin: 30px auto 0;
+    padding: 38px;
+    background-color: #fff;
+    border-radius: 35px;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 6%;
+}
+
+/* PAINEL BRANCO */
+.painel {
+    flex: 1;
+    min-width: 0;
+    max-width: 560px;
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.logo img {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* TEXTO DE APRESENTAÇÃO */
+.subtitulo {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    line-height: 1.4;
+    margin-bottom: 35px;
+}
+
+/* ABAS */
+.abas {
+    width: 100%;
+    height: 60px;
+    background-color: #eeecea;
+    border-radius: 22px;
+    padding: 5px;
+    display: flex;
+    margin-bottom: 35px;
+}
+
+.aba {
+    width: 50%;
+    border: none;
+    border-radius: 17px;
+    background-color: transparent;
+    color: #666;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.aba svg {
+    width: 20px;
+    height: 20px;
+}
+
+.aba.ativa {
+    background-color: #edc45e;
+    color: #171717;
+}
+
+/* FORMULÁRIO */
+.formulario {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CAMPOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.campo > span {
+    color: #666;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.input-container {
+    height: 52px;
+    width: 100%;
+    border: 1px solid #dedddb;
+    background-color: #faf9f8;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    padding: 0 17px;
+    gap: 12px;
+}
+
+.input-container > svg {
+    width: 25px;
+    height: 25px;
+    color: #a6a6a3;
+    flex-shrink: 0;
+}
+
+.input-container input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    color: #444;
+    letter-spacing: 0.5px;
+}
+
+.input-container input::placeholder {
+    color: #aaa;
+}
+
+/* ESPAÇAMENTO ENTRE CAMPOS */
+.campo + .campo {
+    margin-top: 30px;
+}
+
+/* OLHO DA SENHA */
+.olho {
+    border: none;
+    background: transparent;
+    color: #999;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.olho svg {
+    width: 25px;
+    height: 25px;
+}
+
+/* LEMBRAR DE MIM E ESQUECEU A SENHA */
+.opcoes {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px 0;
+    color: #777;
+    font-size: 14px;
+    gap: 8px;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+}
+
+.lembrar input {
+    display: none;
+}
+
+.check {
+    width: 21px;
+    height: 21px;
+    border: 2px solid #aaa;
+    border-radius: 3px;
+    display: inline-block;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.lembrar input:checked + .check {
+    background-color: #edc45e;
+    border-color: #edc45e;
+}
+
+.lembrar input:checked + .check::after {
+    content: "✓";
+    position: absolute;
+    color: #222;
+    font-size: 16px;
+    left: 2px;
+    top: -1px;
+}
+
+.opcoes a {
+    color: #777;
+    text-decoration: none;
+}
+
+/* BOTÃO PRINCIPAL */
+.botao-principal {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 17px;
+    background-color: #edc45e;
+    color: #171717;
+    font-size: 19px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-principal:hover {
+    background-color: #e3b94f;
+}
+
+.botao-principal svg {
+    width: 25px;
+    height: 25px;
+}
+
+/* DIVISOR */
+.divisor {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.divisor span {
+    height: 1px;
+    background-color: #aaa;
+    flex: 1;
+}
+
+.divisor p {
+    white-space: nowrap;
+    font-size: 14px;
+    color: #777;
+}
+
+/* GOOGLE E APPLE */
+.login-social {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+}
+
+.botao-social {
+    height: 52px;
+    width: 50%;
+    border: 1px solid #dedddb;
+    border-radius: 17px;
+    background-color: #fff;
+    color: #111;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+
+.botao-social:hover {
+    background-color: #f7f5f1;
+}
+
+.botao-social svg {
+    width: 27px;
+    height: 27px;
+}
+
+/* TEXTO DE CADASTRO */
+.cadastro {
+    width: 100%;
+    text-align: center;
+    margin-top: 35px;
+    color: #777;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.cadastro a {
+    color: #82702e;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* IMAGEM DO PRÉDIO */
+.auth-foto {
+    flex: 0 0 44%;
+    width: 44%;
+    min-width: 0;
+    height: 744px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+/* RODAPÉ */
+.rodape {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    color: #999;
+    font-size: 13px;
+}
+
+.rodape a {
+    color: #777;
+    text-decoration: none;
+}
+
+/* TABLETS */
+@media (max-width: 1000px) {
+
+    .auth {
+        width: 94%;
+        padding: 25px;
+        gap: 3%;
+        min-height: 750px;
+    }
+
+    .painel {
+        padding: 20px 10px;
+    }
+
+    .auth-foto {
+        flex-basis: 40%;
+        width: 40%;
+        height: 700px;
+    }
+
+    .logo img {
+        width: 165px;
+    }
+
+    .opcoes {
+        font-size: 12px;
+    }
+
+    .cadastro {
+        font-size: 12px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 700px) {
+
+    body {
+        align-items: center;
+    }
+
+    .auth {
+        width: 94%;
+        min-height: auto;
+        margin: 20px auto;
+        padding: 25px 18px;
+        border-radius: 25px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .painel {
+        width: 100%;
+        max-width: none;
+        padding: 15px 5px;
+    }
+
+    .logo {
+        margin-bottom: 35px;
+    }
+
+    .logo img {
+        width: 175px;
+    }
+
+    .subtitulo {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .abas {
+        height: 55px;
+        margin-bottom: 30px;
+    }
+
+    .aba {
+        font-size: 13px;
+    }
+
+    .campo > span {
+        font-size: 14px;
+    }
+
+    .input-container {
+        height: 52px;
+    }
+
+    .campo + .campo {
+        margin-top: 25px;
+    }
+
+    .opcoes {
+        font-size: 12px;
+        margin: 25px 0;
+    }
+
+    .botao-principal {
+        height: 52px;
+        font-size: 17px;
+    }
+
+    .divisor {
+        margin: 25px 0;
+    }
+
+    .botao-social {
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .cadastro {
+        margin-top: 30px;
+        font-size: 12px;
+    }
+
+    /* Esconde a imagem no celular */
+    .auth-foto {
+        display: none;
+    }
+
+    .rodape {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 380px) {
+
+    .auth {
+        width: 96%;
+        padding: 20px 13px;
+    }
+
+    .opcoes {
+        font-size: 11px;
+    }
+
+    .login-social {
+        gap: 8px;
+    }
+
+    .botao-social {
+        font-size: 13px;
+        gap: 6px;
+    }
+
+    .botao-social svg {
+        width: 23px;
+        height: 23px;
+    }
+}
 
 /* TERMOS DE USO E POLÍTICA DE PRIVACIDADE */
-
 .termos {
     display: flex;
     align-items: flex-start;
     gap: 10px;
-    margin: 10px 5px 25px;
-    cursor: pointer;
+    margin: 25px 5px;
     color: #555;
     font-size: 14px;
     line-height: 1.5;
+    cursor: pointer;
 }
 
 .termos input {
     display: none;
 }
 
-.check {
-    width: 23px;
-    height: 23px;
-    border: 2px solid #aaa;
-    border-radius: 4px;
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    flex-shrink: 0;
+.termos .check {
     margin-top: 1px;
 }
 
 .termos input:checked + .check {
-    background-color: #2875e8;
-    border-color: #2875e8;
+    background-color: #edc45e;
+    border-color: #edc45e;
 }
 
 .termos input:checked + .check::after {
     content: "✓";
-    color: white;
-    font-size: 18px;
-    font-weight: bold;
+    position: absolute;
+    color: #222;
+    font-size: 16px;
+    left: 2px;
+    top: -1px;
 }
 
 .texto-termos a {
-    color: #222;
+    color: #82702e;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 700;
 }
-
-
-/* RESPONSIVIDADE - CELULARES */
 
 @media (max-width: 700px) {
-
     .termos {
-        font-size: 21px;
-        gap: 12px;
-        margin: 10px 5px 28px;
+        font-size: 12px;
+        margin: 25px 5px;
     }
-
-    .check {
-        width: 36px;
-        height: 36px;
-        border-radius: 6px;
-        border-width: 3px;
-    }
-
-    .termos input:checked + .check::after {
-        font-size: 27px;
-    }
-
 }
 
-
-/* CELULARES PEQUENOS */
-
-@media (max-width: 450px) {
-
+@media (max-width: 380px) {
     .termos {
-        font-size: 14px;
-        gap: 9px;
-        margin-bottom: 22px;
+        font-size: 11px;
+        margin: 22px 5px;
     }
-
-    .check {
-        width: 25px;
-        height: 25px;
-        border-width: 2px;
-    }
-
-    .termos input:checked + .check::after {
-        font-size: 19px;
-    }
-
 }
