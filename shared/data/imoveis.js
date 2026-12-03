@@ -12,7 +12,7 @@ var IMOVEIS = [
   { id: 20, titulo: "Casa em condomínio", tipo: "casa", finalidade: "comprar", bairro: "Centro", cidade: "Curitiba", uf: "PR", preco: 750000, area: 126, quartos: 2, banheiros: 2, vagas: 1, imagem: "assets/images/casa-3.jpg",  destaque: true },
 
 
-  { id: 11, titulo: "Apartamento", tipo: "apartamento", finalidade: "alugar", bairro: "Centro", cidade: "Florianópolis", uf: "SC", preco: 3200, area: 126, quartos: 2, banheiros: 2, vagas: 1, imagem: "assets/images/imoveis/alugar-1.jpg" },
+  { id: 11, titulo: "Apartamento", tipo: "apartamento", finalidade: "alugar", bairro: "Centro", cidade: "Florianópolis", uf: "SC", preco: 3200, area: 126, quartos: 2, banheiros: 2, vagas: 1, imagem: "assets/images/imoveis/pexels-naimbic-2030037.jpg" },
   { id: 12, titulo: "Casa com piscina", tipo: "casa", finalidade: "alugar", bairro: "Centro", cidade: "Florianópolis", uf: "SC", preco: 7000, area: 126, quartos: 3, banheiros: 2, vagas: 2, imagem: "assets/images/imoveis/alugar-2.jpg" },
   { id: 13, titulo: "Apartamento", tipo: "apartamento", finalidade: "alugar", bairro: "Carvoeira", cidade: "Florianópolis", uf: "SC", preco: 5500, area: 126, quartos: 4, banheiros: 3, vagas: 2, imagem: "assets/images/imoveis/alugar-3.jpg", destaque: true },
   { id: 14, titulo: "Apartamento", tipo: "apartamento", finalidade: "alugar", bairro: "Trindade", cidade: "Florianópolis", uf: "SC", preco: 4500, area: 126, quartos: 3, banheiros: 2, vagas: 2, imagem: "assets/images/imoveis/alugar-4.jpg" },
